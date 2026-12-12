@@ -1,4 +1,4 @@
-# 🧓 Riesgo de longevidad: pronóstico de mortalidad con Lee-Carter y valuación de rentas vitalicias
+#  Riesgo de longevidad: pronóstico de mortalidad con Lee-Carter y valuación de rentas vitalicias
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![statsmodels](https://img.shields.io/badge/statsmodels-0.15-blueviolet)
@@ -12,7 +12,7 @@ Modelación y pronóstico de la **mortalidad por edad** con el modelo **Lee-Cart
 
 ---
 
-## 🧾 Resumen ejecutivo
+## Resumen ejecutivo
 
 | | |
 | --- | --- |
@@ -22,11 +22,11 @@ Modelación y pronóstico de la **mortalidad por edad** con el modelo **Lee-Cart
 | **Resultado** | Ignorar la mejora futura de mortalidad **subestima en 5.67 %** el valor de una renta vitalicia a los 65 años ($i=3\,\%$); para una cartera hipotética de 1,000 pensionados equivale a **74.2 millones** de reserva adicional. |
 | **Herramientas** | Python, `numpy`, `pandas`, `scipy`, `statsmodels`, `matplotlib` |
 
-📚 **Documento teórico y metodológico:** [`docs/marco_teorico.md`](docs/marco_teorico.md) (el porqué, el para qué y el cómo).
+**Documento teórico y metodológico:** [`docs/marco_teorico.md`](docs/marco_teorico.md) (el porqué, el para qué y el cómo).
 
 ---
 
-## 🔍 Principales resultados
+##  Principales resultados
 
 | Resultado | Evidencia |
 | --- | --- |
@@ -50,7 +50,7 @@ Modelación y pronóstico de la **mortalidad por edad** con el modelo **Lee-Cart
 
 ---
 
-## 🧰 Requisitos técnicos
+## Requisitos técnicos
 
 | Componente | Versión con la que se probó |
 | --- | --- |
@@ -66,7 +66,7 @@ Las dependencias están en [`requirements.txt`](requirements.txt) con versiones 
 
 ---
 
-## ▶️ Guía paso a paso
+##  Guía paso a paso
 
 1. **Clona el repositorio**
    ```bash
@@ -100,7 +100,7 @@ Abre una libreta nueva y ejecuta en una celda: `!git clone https://github.com/<t
 
 ---
 
-## 📊 Datos
+##  Datos
 
 | Archivo | Descripción |
 | --- | --- |
@@ -112,7 +112,7 @@ Abre una libreta nueva y ejecuta en una celda: `!git clone https://github.com/<t
 
 ---
 
-## 📁 Estructura del repositorio
+##  Estructura del repositorio
 
 ```text
 longevidad-lee-carter-rentas-vitalicias/
@@ -129,7 +129,7 @@ longevidad-lee-carter-rentas-vitalicias/
 
 ---
 
-## 🧪 Contenido del cuaderno
+##  Contenido del cuaderno
 
 1. Datos y exploración
 2. Estimación del modelo Lee-Carter por SVD (con reajuste de $k_t$)
@@ -141,7 +141,7 @@ longevidad-lee-carter-rentas-vitalicias/
 
 ---
 
-## ⚠️ Alcance y limitaciones
+##  Alcance y limitaciones
 
 * Datos de **Inglaterra y Gales, solo hombres**: demuestran el método, pero no sirven para valuar una cartera mexicana sin recalibrar.
 * La simulación mide el riesgo **sistemático** de longevidad; no incluye el riesgo idiosincrático ni el riesgo de tasa de interés (tasa técnica constante).
@@ -152,14 +152,14 @@ Detalle completo en [`docs/marco_teorico.md`](docs/marco_teorico.md).
 
 ---
 
-## 🙏 Créditos y fuentes
+##  Créditos y fuentes
 
 * Datos: Human Mortality Database, vía el paquete StMoMo (Villegas, Kaishev y Millossovich, 2018).
 * Metodología: Lee y Carter (1992); Booth, Maindonald y Smith (2002); Brouhns, Denuit y Vermunt (2002); Dickson, Hardy y Waters (2013). Lista completa en [`docs/marco_teorico.md`](docs/marco_teorico.md).
 
 ---
 
-## 👤 Autor
+##  Autor
 
 **Alessandro Pérez Piña**
 Facultad de Actuaría y Ciencia de Datos, Universidad Michoacana de San Nicolás de Hidalgo
