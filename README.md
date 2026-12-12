@@ -66,27 +66,7 @@ Las dependencias están en [`requirements.txt`](requirements.txt) con versiones 
 
 ---
 
-##  Guía paso a paso
 
-1. **Clona el repositorio**
-   ```bash
-   git clone https://github.com/<tu-usuario>/longevidad-lee-carter-rentas-vitalicias.git
-   cd longevidad-lee-carter-rentas-vitalicias
-   ```
-2. **Crea y activa un entorno virtual** (recomendado)
-   ```bash
-   python -m venv .venv
-   source .venv/bin/activate        # En Windows: .venv\Scripts\activate
-   ```
-3. **Instala las dependencias**
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. **Abre el cuaderno**
-   ```bash
-   jupyter lab notebooks/lee_carter_longevidad.ipynb
-   ```
-5. **Ejecuta todo:** menú *Run → Run All Cells*. El cuaderno lee `data/mortalidad_hombres_inglaterra_gales_1961_2011.csv` con **ruta relativa** y guarda las figuras en `figures/`. Tarda alrededor de 10 segundos.
 
 **Verificación rápida (la semilla está fija, así que los resultados son reproducibles):**
 
