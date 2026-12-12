@@ -74,12 +74,6 @@ Las dependencias están en [`requirements.txt`](requirements.txt) con versiones 
 * Sección 4: esperanza de vida observada en 2011 = **79.05** años.
 * Sección 6: renta a los 65 años con $i=3\,\%$: estática **13.088**, dinámica **13.831**.
 
-### Ejecutar sin instalar nada (Google Colab)
-
-Abre una libreta nueva y ejecuta en una celda: `!git clone https://github.com/<tu-usuario>/longevidad-lee-carter-rentas-vitalicias.git` y en otra `%cd longevidad-lee-carter-rentas-vitalicias/notebooks`; luego abre y ejecuta `lee_carter_longevidad.ipynb`. Colab ya incluye las librerías necesarias.
-
----
-
 ##  Datos
 
 | Archivo | Descripción |
